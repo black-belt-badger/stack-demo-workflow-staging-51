@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   offline:
-    uses: black-belt-badger/haskell-verification-tools/.github/workflows/stack-demo-verify.yml@9d5fb37e5baf21e93f7b2d8abaa05cf4209241e7
+    uses: black-belt-badger/haskell-verification-tools/.github/workflows/stack-demo-verify.yml@df6509c31c954b73993a866520b785dfd8aec0ff
     with:
       ghc-version: '9.10.3'
       stack-version: '3.11.1'
