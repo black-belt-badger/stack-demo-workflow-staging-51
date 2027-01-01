@@ -1,0 +1,14 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  offline:
+    uses: black-belt-badger/haskell-verification-tools/.github/workflows/stack-demo-verify.yml@9d5fb37e5baf21e93f7b2d8abaa05cf4209241e7
+    with:
+      ghc-version: '9.10.3'
+      stack-version: '3.11.1'
